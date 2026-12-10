@@ -1,0 +1,42 @@
+.app-container {
+  max-width: 920px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.cards-grid {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.game-card {
+  width: 230px;
+  padding: 24px 20px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.game-emoji {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.game-name {
+  margin: 8px 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.game-rating {
+  margin: 0;
+  font-size: 15px;
+  color: #4b5563;
+  font-weight: 600;
+}
